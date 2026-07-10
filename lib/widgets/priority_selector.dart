@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// 1 to 5 priority picker. 1 and 2 use hazard red/deep orange so a
-/// paramedic scans and hits the right one under stress without reading.
+/// 1 to 5 priority picker. 1 and 2 use hazard red/deep orange .
 class PrioritySelector extends StatelessWidget {
   final int? selected;
   final ValueChanged<int> onSelect;

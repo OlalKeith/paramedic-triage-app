@@ -11,7 +11,9 @@ void main() {
   setUp(() async {
     tempDir = await Directory.systemTemp.createTemp('hive_test_');
     Hive.init(tempDir.path);
-    Hive.registerAdapter(TriageRecordAdapter());
+    if (!Hive.isAdapterRegistered(0)) {
+      Hive.registerAdapter(TriageRecordAdapter());
+    }
     repository = TriageRepository();
     await repository.init();
   });

@@ -53,7 +53,7 @@ class _TriageFormScreenState extends ConsumerState<TriageFormScreen> {
 
     // This call returns as soon as the local save completes - the
     // network attempt inside it runs but never blocks this UI thread
-    // from moving on. That's what "does not fail or freeze" means here.
+    // from moving on.
     await ref.read(triageRecordsProvider.notifier).submit(record);
 
     if (!mounted) return;
